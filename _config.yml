@@ -10,9 +10,9 @@
 # site domain, full URL to the production location of your collection
 url: https://khyeje.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /lab_4_collectionbuilder
+baseurl: /loc_collectionbuilder
 # location of code, the full url to your github repository
-source-code: https://github.com/khyeje/lab_4_collectionbuilder
+source-code: https://github.com/khyeje/loc_collectionbuilder
 
 ##########
 # SITE SETTINGS
